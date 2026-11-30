@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <script src="../js/auth-guard.js"></script>
+  <script src="../js/poster-popup.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SchoolZone - 학교 홈페이지</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="school-header">
+      <a href="home.html" class="banner-link" aria-label="SchoolZone 홈">
+        <img src="../images/schoolBanner.png" alt="SchoolZone 학교 배너">
+      </a>
+    </header>
+
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="school-intro.html">학교 소개</a>
+      <a href="student-intro.html">학생 소개</a>
+      <a href="archive.html">자료실</a>
+      <a href="school-album.html">학교 앨범</a>
+    </nav>
+
+    
+    <main>
+      <!-- 슬라이드 -->
+      <section class="hero-section" aria-label="학교 대표 이미지">
+        <div class="slider-window">
+          <div class="slider-track" id="sliderTrack">
+            <img src="../images/wholeMember4.png" alt="전체 멤버4">
+            <img src="../images/wholeMember3.png" alt="전체 멤버3">
+            <img src="../images/wholeMember.png" alt="전체 멤버">
+            <img src="../images/wholeMember2.png" alt="전체 멤버2">
+          </div>
+        </div>
+        <button class="slide-button prev" id="prevSlide" aria-label="이전 이미지">&#9664;</button>
+        <button class="slide-button next" id="nextSlide" aria-label="다음 이미지">&#9654;</button>
+        <div class="slide-dots" id="slideDots" aria-label="슬라이드 선택"></div>
+      </section>
+
+      <section class="info-grid">
+        <!-- 캘린더 -->
+        <div class="panel calendar-panel">
+          <div class="panel-heading">
+            <h2>학교 일정</h2>
+            <span class="heading-en">SCHEDULE</span>
+          </div>
+          <div class="calendar-top">
+            <button id="prevMonth" aria-label="이전 달">◀</button>
+            <strong id="monthLabel">2026년 11월</strong>
+            <button id="nextMonth" aria-label="다음 달">▶</button>
+          </div>
+          <div class="calendar-weekdays">
+            <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+          </div>
+          <div class="calendar-days" id="calendarDays"></div>
+          <div class="schedule-detail">
+            <h3 id="selectedDate">날짜를 선택해 주세요.</h3>
+            <ul id="scheduleList"><li>일정을 확인할 날짜를 선택하세요.</li></ul>
+          </div>
+        </div>
+
+        <!-- 공지사항 -->
+        <div class="right-panels">
+          <section class="panel notice-panel">
+            <div class="panel-heading">
+              <h2>공지사항</h2>
+              <a href="https://cafe.naver.com/f-e/cafes/31266268/menus/2?viewType=L" target="_blank" rel="noopener">더보기 +</a>
+            </div>
+            
+        <ul class="post-list">
+
+          <li>
+            <a href="https://cafe.naver.com/eomseokdae/712" target="_blank" rel="noopener">
+              <b>스쿨존 관련 공지</b>
+            </a>
+            <time>2025.04.30</time>
+          </li>
+
+          <li>
+            <a href="https://cafe.naver.com/eomseokdae/1085" target="_blank" rel="noopener">
+              <b>School Zone | 소통 디스코드 오픈</b>
+            </a>
+            <time>2025.09.13</time>
+          </li>
+
+          <li>
+            <a href="https://cafe.naver.com/eomseokdae/1694" target="_blank" rel="noopener">
+              <b>[스쿨존] 추억 사진 대회 - 너의 추억을 보여줘!</b>
+            </a>
+            <time>2026.11.26</time>
+          </li>
+
+          <li>
+            <a href="https://cafe.naver.com/eomseokdae/1695" target="_blank" rel="noopener">
+              <b>[스쿨 존] 너의 추억을 보여줘 - 키캡 시안입니다~ 🏫</b>
+            </a>
+            <time>2026.11.26</time>
+          </li>
+
+        </ul>
+        </section>
+        </div>
+      </section>
+
+      <!-- 채널 바로가기 -->
+      <section class="panel channel-panel">
+        <div class="panel-heading">
+          <h2>추풍령고 누리소통망 바로가기</h2>
+        </div>
+
+        <div class="channel-grid">
+
+          <a class="channel-item youtube" href="https://www.youtube.com/@SchoolZone_KR" target="_blank" rel="noopener">
+            <img src="../images/youtube2.png" alt="유튜브">
+          </a>
+
+          <a class="channel-item fancafe" href="https://cafe.naver.com/eomseokdae" target="_blank" rel="noopener">
+            <img src="../images/cafe2.png" alt="네이버 팬카페">
+          </a>
+
+          <a class="channel-item twitter" href="https://x.com/SchoolZone_KR" target="_blank" rel="noopener">
+            <img src="../images/X2.png" alt="X">
+          </a>
+
+          <a class="channel-item instagram" href="https://www.instagram.com/schoolzone.official" target="_blank" rel="noopener">
+            <img src="../images/Instagram2.png" alt="인스타그램">
+          </a>
+
+        </div>
+      </section>
+
+      <!-- 학생 소개 -->
+      <section class="panel member-panel">
+        <div class="panel-heading">
+          <h2>추풍령고 학교 학생들</h2>
+          <a href="student-intro.html">학생 소개 바로가기 +</a>
+        </div>
+        <div class="member-grid">
+          <a class="member-item" href="member/member-eom.html">
+            <img src="../images/Eom2.png" alt="엄 멤버">
+            <span>엄석대</span>
+          </a>
+          <a class="member-item" href="member/member-zeu.html">
+            <img src="../images/Zeu2.png" alt="즈 멤버">
+            <span>즈까락</span>
+          </a>
+          <a class="member-item" href="member/member-boong.html">
+            <img src="../images/Boong2.png" alt="붕 멤버">
+            <span>붕붕붕</span>
+          </a>
+          <a class="member-item" href="member/member-tae.html">
+            <img src="../images/Tae2.png" alt="태 멤버">
+            <span>태칸</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 학교 앨범 -->
+      <section class="panel album-panel">
+        <div class="panel-heading">
+          <h2>학교 앨범</h2>
+          <a href="school-album.html">앨범 더보기 +</a>
+        </div>
+        <div class="album-grid">
+          <img src="../images/wholeMember2.png" alt="학교 앨범 사진 1">
+          <img src="../images/wholeMember.png" alt="학교 앨범 사진 2">
+          <img src="../gallery/album3.png" alt="학교 앨범 사진 3">
+          <img src="../gallery/album4.png" alt="학교 앨범 사진 4">
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>ⓒ SchoolZone FANPAGE</p>
+      <p>본 페이지는 팬 활동을 위한 비공식 팬페이지입니다.</p>
+    </footer>
+  </div>
+  <script src="../js/schedules.js"></script>
+  <script src="../js/main.js"></script>
+
+  <!-- 홍보 포스터 팝업 -->
+<div id="posterPopup" class="poster-popup">
+    <div class="poster-overlay"></div>
+
+    <div class="poster-content">
+        <button type="button" id="posterClose" class="poster-close">×</button>
+
+        <img src="../images/photoPoster.png" alt="컨텐츠 홍보 포스터">
+
+        <div class="poster-footer">
+            <label>
+                <input type="checkbox" id="hideToday">
+                오늘 하루 보지 않기
+            </label>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+<!-- 카페 공지사항 글 추가는 아래 형식으로 -->
+
+<!-- 
+
+          <li>
+            <a href="네이버카페_게시글_URL" target="_blank" rel="noopener">
+              두 번째 공지사항 제목
+            </a>
+            <time>2026.11.28</time>
+          </li> 
+
+-->

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <script src="../js/auth-guard.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>엄석대 학생의 번안본 - SchoolZone</title>
+
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/translation-book.css">
+
+  <link rel="stylesheet" href="../../css/scroll-top.css">
+</head>
+
+<body>
+  <div class="site-wrap">
+
+    <header class="school-header">
+      <a href="home.html" class="banner-link">
+        <img src="../images/schoolBanner.png" alt="SchoolZone 학교 배너">
+      </a>
+    </header>
+
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="school-intro.html">학교 소개</a>
+      <a href="student-intro.html">학생 소개</a>
+      <a href="archive.html">자료실</a>
+      <a href="school-album.html">학교 앨범</a>
+    </nav>
+
+    <main class="panel subpage translation-page">
+
+      <div class="book-heading">
+        <div>
+          <h1>엄석대 학생의 번안본</h1>
+        </div>
+      </div>
+
+      <!-- 번안곡 검색 -->
+<section class="translation-search">
+    <h2>번안곡 검색</h2>
+
+    <input
+        type="text"
+        id="song-search"
+        placeholder="곡 제목, 가수, 가사 검색"
+        autocomplete="off"
+    >
+
+    <div id="search-results"></div>
+</section>
+
+      <div class="book-layout">
+
+  <!-- 접이식 목차 -->
+  <section class="toc-panel">
+
+    <button type="button" id="toc-toggle" class="toc-toggle">
+      <span>목차</span>
+      <span id="toc-arrow">▼</span>
+    </button>
+
+    <div id="toc-content" class="toc-content" hidden>
+      <div id="toc-list">
+        <!-- JavaScript가 가수와 곡 목록을 넣습니다. -->
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 전자책 -->
+  <section class="book-section">
+
+    <div class="book-spread" id="book-spread">
+
+      <article class="book-page" id="left-page"></article>
+
+      <article class="book-page right-page" id="right-page"></article>
+
+    </div>
+
+    <div class="book-controls">
+
+      <button type="button" id="prev-button">
+        이전 페이지
+      </button>
+
+      <div class="page-status">
+        <span id="page-counter">표지</span>
+      </div>
+
+      <button type="button" id="next-button">
+        다음 페이지
+      </button>
+
+    </div>
+
+    <div class="page-jump">
+      <label for="page-input">페이지 이동</label>
+      <input
+        type="number"
+        id="page-input"
+        min="1"
+        placeholder="페이지 번호"
+      >
+      <button type="button" id="go-button">이동</button>
+    </div>
+
+    <p class="keyboard-guide">
+      키보드의 ← → 방향키로도 페이지를 넘길 수 있습니다.
+    </p>
+
+  </section>
+
+  <a class="subpage-back" href="archive.html">
+          ← 돌아가기
+        </a>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>ⓒ SchoolZone FANPAGE</p>
+      <p>본 페이지는 팬 활동을 위한 비공식 팬페이지입니다.</p>
+    </footer>
+
+  </div>
+
+  <script src="../js/translation-book.js"></script>
+
+  <script src="../../js/scroll-top.js"></script>
+</body>
+</html>

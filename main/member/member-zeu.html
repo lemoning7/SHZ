@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <script src="../../js/auth-guard.js"></script>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>즈까락 학생 소개 - SchoolZone</title>
+  <link rel="stylesheet" href="../../css/main.css">
+  <link rel="stylesheet" href="../../css/student-profile.css">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="school-header">
+      <a href="../home.html" class="banner-link">
+        <img src="../../images/schoolBanner.png" alt="SchoolZone 학교 배너">
+      </a>
+    </header>
+
+    <nav class="main-nav" aria-label="주 메뉴">
+      <a href="../school-intro.html">학교 소개</a>
+      <a href="../student-intro.html">학생 소개</a>
+      <a href="../archive.html">자료실</a>
+      <a href="../school-album.html">학교 앨범</a>
+    </nav>
+
+    <main class="panel subpage">
+      <h1>즈까락 학생 소개</h1>
+
+      <div class="student-profile" style="--profile-color:rgb(183, 121, 70); --profile-text:#ffffff;">
+
+        <div class="profile-photo">
+          <img src="../../images/YumZeu.png" alt="즈까락 학생">
+        </div>
+
+        <table class="profile-table">
+          <tr><th>이름</th><td><b>즈까락</b></td></tr>
+          <tr>
+            <th>출생</th>
+            <td>
+              <div class="birth-info">
+                <span><b>1989/06/03</b></span>
+
+                <div class="birth-popup-wrap">
+                  <button class="red-pill-button" type="button"
+                    onclick="toggleBirthPopup(event)">
+                    💊
+                  </button>
+
+                  <div class="birth-popup" id="birth-popup" hidden>
+                    <div class="birth-popup-top">
+                      <span class="birth-popup-year">1999/06/03</span>
+                      <button class="birth-popup-close" type="button"
+                        onclick="closeBirthPopup(event)">×</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </td>
+          </tr>
+          <tr><th>키</th><td><b>188.6cm</b></td></tr>
+          <tr><th>학생회 소속</th><td><b>체육부, 봉사부</b></td></tr>
+          <tr><th>별명</th><td><b>까락쌤</b></td></tr>
+          
+          <!-- 플랫폼 -->
+          <tr>
+            <th>플랫폼</th>
+            <td>
+              <div class="sns-links">
+                <a href="https://www.sooplive.com/station/lights5655" target="_blank" rel="noopener noreferrer">
+                  <img src="../../images/soop_logo.png" alt="숲" class="sns-icon">
+                </a>
+                <b>즈까락∥</b>
+
+                <a href="https://chzzk.naver.com/8358bb59662e19f1a0566544c323990d" target="_blank" rel="noopener noreferrer">
+                  <img src="../../images/chzzk_logo.png" alt="치지직" class="sns-icon">
+                </a>
+                <b>즈까락</b>
+              </div>
+            </td>
+          </tr>
+
+          <!-- SNS -->
+          <tr>
+            <th>SNS</th>
+            <td>
+              <div class="sns-links">
+                <a href="https://www.youtube.com/@JeuKkaRak" target="_blank" rel="noopener noreferrer">
+                  <img src="../../images/youtube_logo.png" alt="유튜브" class="sns-icon">
+                </a>
+                <b>즈까락 행진곡</b>
+
+                <a href="https://x.com/JeuKkaRak" target="_blank" rel="noopener noreferrer">
+                  <img src="../../images/x_logo.png" alt="X" class="sns-icon">
+                </a>
+                <b>즈까락🥢</b>
+
+                <a href="https://www.instagram.com/jeukkarak" target="_blank" rel="noopener noreferrer">
+                  <img src="../../images/instagram_logo.png" alt="인스타그램" class="sns-icon">
+                </a>
+                <b>jeukkarak</b>
+
+                <!-- <a href="새로운_SNS_링크" target="_blank" rel="noopener noreferrer">
+                  <img src="../images/새로운_로고.png" alt="새로운 SNS" class="sns-icon">
+                </a> -->
+                <!-- 새로운 링크를 추가하고 싶다면 위 형식으로 추가하면 됨 -->
+              </div>
+            </td>
+          </tr>
+        </table>
+
+        <section class="profile-extra">
+          <h2>여담</h2>
+          <p><b>- 교장 선생님의 노예 1호로 학교의 온갖 수리란 수리는 도맡아 하는 편이다</b></p>
+        </section>
+
+        <div class="profile-extra red-pill-extra">
+          <details>
+            <summary>
+              💊여담
+            </summary>
+
+            <div class="red-pill-content"> <b>- 담배는 안핀다고 한다, 술도 그닥 즐기지 않는 편이라고
+              - 키가 상당히 큰 편이다. 아마 네 멤버 중 가장 장신이지 않을까 싶다</b>
+            </div>
+          </details>
+        </div>
+
+      </div>
+
+      <a class="subpage-back" href="../student-intro.html">← 돌아가기</a>
+    </main>
+
+    <footer class="site-footer">
+      <p>ⓒ SchoolZone FANPAGE</p>
+      <p>본 페이지는 팬 활동을 위한 비공식 팬페이지입니다.</p>
+    </footer>
+  </div>
+  <script>
+    function toggleBirthPopup(event) {
+      event.stopPropagation();
+
+      const popup = document.getElementById("birth-popup");
+
+      popup.hidden = !popup.hidden;
+    }
+
+    function closeBirthPopup() {
+      document.getElementById("birth-popup").hidden = true;
+    }
+
+    document.addEventListener("click", function(event) {
+      const popup = document.getElementById("birth-popup");
+      const wrap = document.querySelector(".birth-popup-wrap");
+
+      if (!popup.hidden && !wrap.contains(event.target)) {
+        popup.hidden = true;
+      }
+    });
+  </script>
+</body>
+</html>
+
