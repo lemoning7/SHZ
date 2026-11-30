@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchoolZone</title>
+
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+    <!-- 배경 영상 -->
+    <video id="background-video" autoplay loop muted playsinline>
+        <source src="video/intro.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <!-- 처음 나타나는 안내 문구 -->
+    <p id="click-guide">빈 곳을 클릭하세요</p>
+
+    <!-- 비밀번호 입력 화면 -->
+    <div class="container">
+
+        <img src="images/schoolzone_logo.png"
+             class="logo"
+             alt="School Zone">
+
+        <div class="password-box">
+
+            <span class="icon-left"><img src="images/student_logo.png" alt="SchoolZone 로고" class="login-logo"></span>
+
+            <input
+                id="password"
+                type="password"
+                placeholder="비밀번호를 입력해주세요">
+
+            <button
+                id="togglePassword"
+                type="button">
+                👁
+            </button>
+
+        </div>
+
+        <button
+            class="enter-button"
+            onclick="checkPassword()">
+            입장하기
+        </button>
+
+        <p id="error-message"></p>
+
+    </div>
+
+    <!-- 배경 음악 -->
+    <audio id="bgm" loop>
+        <source src="audio/SchoolZoneBGM.mp3" type="audio/wav">
+    </audio>
+
+    <script src="js/login.js"></script>
+
+</body>
+</html>
