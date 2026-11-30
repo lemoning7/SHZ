@@ -1,0 +1,157 @@
+
+/* =================================
+   학생부 공통 디자인
+================================= */
+
+.student-record {
+    --theme-color: #668B68;
+    --theme-light: #F1F6F0;
+    --theme-border: #DCE8DA;
+    --theme-text: #405744;
+}
+
+/* 학생별 테마 */
+
+.student-record.theme-eom {
+    --theme-color: #665044;
+    --theme-light: #F5F0EC;
+    --theme-border: #E5DAD1;
+    --theme-text: #4C382E;
+}
+
+.student-record.theme-zeu {
+    --theme-color: #C17B43;
+    --theme-light: #FBF3EA;
+    --theme-border: #EEDCCB;
+    --theme-text: #85512D;
+}
+
+.student-record.theme-boong {
+    --theme-color: #668B68;
+    --theme-light: #F1F6F0;
+    --theme-border: #DCE8DA;
+    --theme-text: #405744;
+}
+
+.student-record.theme-tae {
+    --theme-color: #92999C;
+    --theme-light: #F3F5F5;
+    --theme-border: #DEE2E3;
+    --theme-text: #555E61;
+}
+
+/* 상단 제목 영역 */
+
+.record-top {
+    text-align: center;
+    padding: 25px 0 30px;
+    border-bottom: 1px solid var(--theme-border);
+}
+
+.record-label {
+    color: var(--theme-color);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.record-top h1 {
+    margin: 12px 0;
+    color: var(--theme-text);
+}
+
+.record-top p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* 활동별 영역 */
+
+.record-section {
+    margin-top: 35px;
+}
+
+.record-section h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--theme-color);
+    color: var(--theme-text);
+    font-size: 20px;
+}
+
+.section-description {
+    margin: 12px 0 15px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* 활동 기록 영역 */
+
+.record-empty {
+    padding: 22px 15px;
+    background: var(--theme-light);
+    border: 1px solid var(--theme-border);
+    border-radius: 6px;
+    color: #888;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* 번안본 링크 */
+
+.translation-link {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 15px;
+    background: var(--theme-light);
+    border: 1px solid var(--theme-border);
+    border-radius: 6px;
+    color: var(--theme-text);
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.translation-link:hover {
+    background: var(--theme-border);
+}
+
+.translation-icon {
+    font-size: 28px;
+}
+
+.translation-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.translation-text strong {
+    font-size: 15px;
+}
+
+.translation-text small {
+    color: #888;
+    font-size: 13px;
+}
+
+.translation-arrow {
+    margin-left: auto;
+    color: var(--theme-color);
+    font-size: 25px;
+}
+
+/* 활동 바로가기 링크 밑줄 제거 */
+.student-record .translation-link {
+    text-decoration: none;
+}
+
+.student-record .translation-link:hover {
+    text-decoration: none;
+}
+
+/* 활동 바로가기 링크 hover 색상 유지 */
+.student-record .translation-link:hover {
+    color: inherit;
+    text-decoration: none;
+}

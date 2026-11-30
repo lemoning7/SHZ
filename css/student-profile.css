@@ -1,0 +1,216 @@
+
+/* 학생 프로필 공통 디자인 */
+
+.student-profile {
+  --profile-color: #514139;
+  --profile-text: #ffffff;
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.profile-photo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-photo img {
+  width: min(100%, 360px);
+  max-height: 360px;
+  object-fit: contain;
+  background: #e8f4ed;
+}
+
+.profile-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #d5d5d5;
+  background: #ffffff;
+  font-size: 15px;
+}
+
+.profile-table th {
+  width: 115px;
+  padding: 13px 10px;
+  background: var(--profile-color);
+  color: var(--profile-text);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.profile-table td {
+  padding: 13px 15px;
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* 출생 정보 */
+
+.birth-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.red-pill-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: 1px solid #d94b4b;
+  border-radius: 15px;
+  background: #fff5f5;
+  color: #c83232;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.red-pill-button:hover {
+  background: #ffe3e3;
+}
+
+/* 작은 출생년도 팝업 */
+
+.birth-popup-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.birth-popup {
+  position: absolute;
+  z-index: 100;
+  top: 100%;
+  left: 0;
+  margin-top: 8px;
+  width: 155px;
+  padding: 12px;
+  border: 1px solid #d5b5b5;
+  border-radius: 8px;
+  background: #fffafa;
+  color: #333333;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.birth-popup[hidden] {
+  display: none;
+}
+
+.birth-popup-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.birth-popup-close {
+  border: none;
+  background: transparent;
+  color: #777;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.birth-popup-year {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* 여담 */
+
+.profile-extra {
+  margin-top: 25px;
+  border: 1px solid #d5d5d5;
+  background: #ffffff;
+}
+
+.profile-extra h2 {
+  margin: 0;
+  padding: 11px 15px;
+  background: var(--profile-color);
+  color: var(--profile-text);
+  font-size: 17px;
+}
+
+.profile-extra p {
+  margin: 0;
+  padding: 17px;
+  color: #333333;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+@media (max-width: 500px) {
+  .profile-table th {
+    width: 90px;
+    padding: 11px 6px;
+  }
+
+  .profile-table td {
+    padding: 11px 10px;
+  }
+}
+
+/* 플랫폼 및 SNS 로고 */
+.sns-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sns-icon {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+  vertical-align: middle;
+  transition: transform 0.2s;
+}
+
+
+/* 프로필 색상에 맞춘 빨간약 여담 */
+.red-pill-extra {
+  margin-top: 12px;
+  border: 1px solid var(--profile-color);
+  background: #ffffff;
+}
+
+.red-pill-extra summary {
+  padding: 12px 15px;
+  background: color-mix(in srgb, var(--profile-color) 15%, white);
+  color: #333333;
+  font-weight: bold;
+  cursor: pointer;
+  list-style: none;
+}
+
+/* 기본 화살표 대신 직접 표시 */
+.red-pill-extra summary::after {
+  content: "＋";
+  float: right;
+}
+
+.red-pill-extra details[open] summary::after {
+  content: "－";
+}
+
+.red-pill-content {
+  padding: 16px;
+  background: #ffffff;
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+  border-top: 1px solid var(--profile-color);
+}
+
+.subpage-back,
+.subpage-back:hover {
+    text-decoration: none;
+}
+
+
+

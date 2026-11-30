@@ -1,0 +1,476 @@
+/* 게임 활동 페이지 */
+
+/* 빠른 이동 영역 */
+
+.game-navigation {
+    margin-top: 35px;
+    padding: 20px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    background: #F5F0EC;
+}
+
+.game-navigation h2 {
+    margin: 0 0 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #665044;
+    color: #4C382E;
+    font-size: 20px;
+}
+
+.game-nav-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.game-nav-group:last-child {
+    margin-bottom: 0;
+}
+
+.game-nav-group strong {
+    min-width: 45px;
+    padding-top: 6px;
+    color: #665044;
+    font-size: 14px;
+}
+
+.game-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.game-nav-links a {
+    display: inline-block;
+    min-width: 30px;
+    padding: 6px 9px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #927B6B;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.game-nav-links a:hover {
+    background: #927B6B;
+    color: #FFFFFF;
+}
+
+
+/* 게임 목록 */
+
+.game-list {
+    margin-top: 35px;
+}
+
+.alphabet-heading {
+    margin: 35px 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #665044;
+    color: #4C382E;
+    font-size: 20px;
+}
+
+
+/* 게임 항목 */
+
+.game-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.game-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 20px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    background: #FFFFFF;
+    transition: 0.2s;
+}
+
+.game-item:hover {
+    background: #F5F0EC;
+}
+
+.game-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.game-name {
+    color: #4C382E;
+    font-size: 15px;
+}
+
+.game-genre {
+    color: #999;
+    font-size: 12px;
+}
+
+
+/* 영상 링크 */
+
+/* 영상 링크 */
+.game-videos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 260px;
+    max-width: 100%;
+}
+
+.video-link {
+    display: block;
+    padding: 7px 12px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    color: #927B6B;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.video-link {
+    display: inline-block;
+    padding: 7px 12px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    color: #927B6B;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.video-link:hover {
+    background: #927B6B;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+
+/* 기록 페이지로 돌아가기 */
+
+.back-link {
+    display: inline-block;
+    margin-top: 35px;
+}
+
+
+/* 작은 화면 */
+
+@media (max-width: 600px) {
+    .game-navigation {
+        padding: 15px;
+    }
+
+    .game-nav-group {
+        gap: 10px;
+    }
+
+    .game-nav-links {
+        gap: 5px;
+    }
+
+    .game-nav-links a {
+        min-width: 26px;
+        padding: 5px 7px;
+        font-size: 12px;
+    }
+
+    .game-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 15px;
+    }
+
+    .game-videos {
+        justify-content: flex-start;
+        width: 100%;
+        max-width: 260;
+    }
+}
+
+
+/* =================================
+   게임 활동 페이지 추가 디자인
+================================= */
+
+/* 상단 소개 영역 */
+
+.record-header {
+    margin: 25px 0 20px;
+    padding: 15px 18px;
+    background-color: #F8F5F2;
+    border-radius: 8px;
+    color: #78695F;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.record-number {
+    color: #665044;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.record-header h1 {
+    margin: 12px 0;
+    color: #4C382E;
+    font-size: 28px;
+}
+
+.record-header p {
+    color: #888;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* 초성별 게임 목록 전체 */
+
+.game-list {
+    margin-top: 35px;
+    padding: 25px;
+    background: #FFFFFF;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+}
+
+
+/* 초성별 제목 */
+
+.alphabet-heading {
+    margin: 25px 0 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #D5C7BC;
+    color: #4C382E;
+    font-size: 19px;
+}
+
+.alphabet-heading:first-child {
+    margin-top: 0;
+}
+
+
+/* 게임 항목 사이 간격 */
+
+.game-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+/* 게임 항목 */
+
+.game-item {
+    background: #FAF8F6;
+}
+
+.game-item:hover {
+    background: #F5F0EC;
+}
+
+
+/* 모바일 화면 */
+
+@media (max-width: 600px) {
+    .game-list {
+        padding: 15px;
+    }
+
+    .record-header {
+        padding: 20px 0 25px;
+    }
+
+    .record-header h1 {
+        font-size: 24px;
+    }
+}
+
+.dubbing-top {
+    text-align: center;
+}
+
+/* 페이지 제목 디자인 통일 */
+.dubbing-top {
+    text-align: center;
+    font-family: inherit;
+}
+
+.dubbing-label {
+    color: #665044;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.dubbing-top h1 {
+    color: #4C382E;
+    font-family: inherit;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.dubbing-top p {
+    color: #888;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+/* 게임 검색창 */
+.game-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 30px;
+    padding: 15px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    background: #F5F0EC;
+}
+
+.game-search input {
+    flex: 1;
+    min-width: 180px;
+    padding: 10px 12px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+.game-search input:focus {
+    border-color: #927B6B;
+}
+
+.game-search button {
+    padding: 10px 18px;
+    border: 1px solid #927B6B;
+    border-radius: 4px;
+    background: #927B6B;
+    color: #FFFFFF;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.game-search button:hover {
+    background: #665044;
+}
+
+#gameSearchMessage {
+    flex-basis: 100%;
+    margin: 0;
+    color: #927B6B;
+    font-size: 13px;
+}
+
+/* 접이식 게임 목록 */
+.alphabet-heading {
+    cursor: pointer;
+    scroll-margin-top: 20px;
+}
+
+.alphabet-heading::after {
+    content: "＋";
+    float: right;
+    font-size: 17px;
+    color: #927B6B;
+}
+
+.alphabet-heading.active::after {
+    content: "－";
+}
+
+.game-group {
+    display: none;
+}
+
+.game-group.open {
+    display: flex;
+}
+
+/* 검색한 게임 강조 */
+.game-item.search-highlight {
+    border: 2px solid #927B6B;
+    background: #F5F0EC;
+    scroll-margin-top: 30px;
+}
+
+/* 접이식 목록 숨김 처리 */
+.game-group[hidden] {
+    display: none !important;
+}
+
+/* A~Z 상위 목록 */
+.alphabet-main-heading {
+    margin: 35px 0 15px;
+    padding: 15px 18px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    background: #F5F0EC;
+    color: #4C382E;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.alphabet-main-heading::after {
+    content: "＋";
+    float: right;
+    color: #927B6B;
+}
+
+.alphabet-main-heading.active::after {
+    content: "－";
+}
+
+/* A~Z 하위 목록 영역 */
+.alphabet-section {
+    display: none;
+    padding-left: 15px;
+}
+
+.alphabet-section.open {
+    display: block;
+}
+
+/* ㄱ~ㅎ 상위 제목 디자인 통일 */
+.alphabet-main-heading {
+    margin: 35px 0 15px;
+    padding: 0 0 10px;
+    border: none;
+    border-bottom: 2px solid #665044;
+    border-radius: 0;
+    background: transparent;
+    color: #4C382E;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.alphabet-main-heading::after {
+    content: "＋";
+    float: right;
+    color: #927B6B;
+}
+
+.alphabet-main-heading.active::after {
+    content: "－";
+}

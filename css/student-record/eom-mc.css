@@ -1,0 +1,177 @@
+
+/* MC·내레이션 활동 안내 */
+.mc-header {
+    margin: 25px 0 20px;
+    padding: 15px 18px;
+    background-color: #F8F5F2;
+    border-radius: 8px;
+    color: #78695F;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 분류 목록 */
+.mc-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* 분류 하나 */
+.mc-category {
+    border: 1px solid #E5DDD6;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+}
+
+/* 분류 제목 */
+.mc-category summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 20px;
+    background-color: #F8F5F2;
+    font-size: 15px;
+    font-weight: 600;
+    color: #51443C;
+    cursor: pointer;
+    list-style: none;
+}
+
+.mc-category summary::-webkit-details-marker {
+    display: none;
+}
+
+/* 펼침 표시 */
+.mc-category summary::after {
+    content: "+";
+    margin-left: auto;
+    font-size: 20px;
+    font-weight: 400;
+    color: #8A7769;
+}
+
+.mc-category[open] summary::after {
+    content: "−";
+}
+
+/* 분류 번호 */
+.category-number {
+    color: #A18B79;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* 표 영역 */
+.mc-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* 활동 목록 표 */
+.mc-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* 표 제목 */
+.mc-table th {
+    padding: 14px 10px;
+    background-color: #FCFAF8;
+    color: #6E5C50;
+    font-weight: 600;
+    border-bottom: 1px solid #E5DDD6;
+    white-space: nowrap;
+}
+
+/* 표 내용 */
+.mc-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #EEE9E5;
+    color: #554A43;
+}
+
+/* 마지막 줄 아래쪽 선 제거 */
+.mc-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 콘텐츠명 */
+.mc-table td.content-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #51443C;
+    white-space: nowrap;
+}
+
+/* 행 전체에 마우스를 올렸을 때 */
+.mc-table tbody tr:hover td {
+    background-color: #F5F0EC;
+}
+
+/* 새로운 콘텐츠가 시작되는 줄 */
+.mc-table tbody tr.new-content td {
+    border-top: 2px solid #D5C7BC;
+}
+
+/* 영상 및 후기 링크 */
+.mc-table a {
+    color: #8A6F5D;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.mc-table a:hover {
+    text-decoration: underline;
+}
+
+/* 비공개 영상 */
+.video-private {
+    color: #9A918B;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    .mc-category summary {
+        padding: 15px;
+    }
+
+    .mc-table {
+        min-width: 450px;
+    }
+}
+
+/* 영상 보기 / 후기 보기 버튼 */
+.mc-table td a {
+    display: inline-block;
+    margin: 2px;
+    padding: 7px 12px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #927B6B;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none !important;
+    transition: 0.2s;
+}
+
+/* 마우스를 올렸을 때 */
+.mc-table td a:hover {
+    background: #927B6B;
+    color: #FFFFFF;
+    text-decoration: none !important;
+}
+
+.mc-table td.work-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #51443C;
+    white-space: nowrap;
+}

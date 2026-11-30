@@ -1,0 +1,390 @@
+/* 전체 전자책 영역 */
+.translation-page {
+  padding: 25px;
+}
+
+.book-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #cbded5;
+  padding-bottom: 15px;
+}
+
+.book-heading h1 {
+  margin: 0 0 8px;
+}
+
+.book-heading p {
+  margin: 0;
+  color: #71857b;
+  font-size: 14px;
+}
+
+/* 목차와 책을 나란히 배치 */
+.book-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+/* 목차 영역 */
+.toc-panel {
+  width: 100%;
+  margin-bottom: 20px;
+  border: 1px solid #cbded5;
+  border-radius: 5px;
+  background: #e7f1e9;
+  overflow: hidden;
+}
+
+/* 목차 열기 버튼 */
+.toc-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px 18px;
+  border: none;
+  background: #e7f1e9;
+  color: #426b59;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+
+.toc-toggle:hover {
+  background: #dcebe0;
+}
+
+/* 목차 내용 */
+.toc-content {
+  padding: 12px 18px;
+  border-top: 1px solid #cbded5;
+}
+
+/* 가수 목록 */
+.artist-group {
+  border-bottom: 1px solid #dce8df;
+}
+
+.artist-group:last-child {
+  border-bottom: none;
+}
+
+/* 가수명 버튼 */
+.artist-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 12px 5px;
+  border: none;
+  background: transparent;
+  color: #466d55;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: left;
+  cursor: pointer;
+}
+
+/* 곡 목록 */
+.song-list {
+  padding: 0 0 10px 18px;
+}
+
+.song-list button {
+  display: block;
+  width: 100%;
+  padding: 8px 5px;
+  border: none;
+  background: transparent;
+  color: #64796c;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.song-list button:hover {
+  color: #315d42;
+  text-decoration: underline;
+}
+
+/* 책과 목차를 세로로 배치 */
+.book-layout {
+  display: block;
+}
+
+.book-section {
+  width: 100%;
+  min-width: 0;
+}
+
+/* 전자책 영역 */
+.book-section {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 양면 펼침 */
+.book-spread {
+  display: flex;
+  width: 100%;
+  min-height: 480px;
+  background: #e8e3d7;
+  border: 1px solid #c9c1b2;
+  border-radius: 5px;
+  padding: 15px;
+  gap: 2px;
+}
+
+/* 각각의 책 페이지 */
+.book-page {
+  flex: 1;
+  min-width: 0;
+  min-height: 450px;
+  padding: 35px 28px;
+  background: #fffdf6;
+  color: #514d43;
+  box-sizing: border-box;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+}
+
+.book-page h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: #506c5c;
+}
+
+.book-page h3 {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: normal;
+  color: #9a927f;
+}
+
+.book-page p {
+  white-space: pre-line;
+  line-height: 1.9;
+  font-size: 14px;
+  margin: 0;
+}
+
+.book-page .page-number {
+  margin-top: auto;
+  padding-top: 25px;
+  text-align: center;
+  font-size: 12px;
+  color: #aaa18f;
+}
+
+/* 표지 */
+.cover-page {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #f5f1e6;
+}
+
+.cover-page .cover-small {
+  margin-bottom: 25px;
+  color: #8a9d8b;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.cover-page h2 {
+  font-size: 27px;
+  line-height: 1.5;
+  color: #536e5b;
+}
+
+.cover-page .cover-description {
+  margin-top: 15px;
+  color: #918b7c;
+  font-size: 13px;
+}
+
+.cover-page .cover-decoration {
+  margin-top: 45px;
+  color: #a6b8a3;
+  font-size: 13px;
+}
+
+/* 오른쪽 페이지 */
+.right-page {
+  border-left: 1px solid #e6dfd0;
+}
+
+/* 페이지 이동 버튼 */
+.book-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.book-controls button,
+.page-jump button {
+  padding: 9px 17px;
+  border: 1px solid #9bb9a6;
+  border-radius: 4px;
+  background: #f2f8f3;
+  color: #466d55;
+  cursor: pointer;
+}
+
+.book-controls button:hover,
+.page-jump button:hover {
+  background: #e1eee4;
+}
+
+.book-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.page-status {
+  color: #64796c;
+  font-size: 13px;
+}
+
+/* 페이지 번호 입력 */
+.page-jump {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 13px;
+  color: #64796c;
+}
+
+.page-jump input {
+  width: 100px;
+  padding: 8px;
+  border: 1px solid #cbded5;
+  border-radius: 4px;
+}
+
+.keyboard-guide {
+  margin-top: 12px;
+  text-align: center;
+  color: #929b94;
+  font-size: 12px;
+}
+
+/* 화면이 좁을 때 */
+@media (max-width: 750px) {
+
+  .book-spread {
+    min-height: 380px;
+    padding: 8px;
+  }
+
+  .book-page {
+    min-height: 360px;
+    padding: 20px 12px;
+  }
+
+  .book-page h2 {
+    font-size: 16px;
+  }
+
+  .book-page p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .cover-page h2 {
+    font-size: 20px;
+  }
+}
+
+/* 번안곡 검색 */
+.translation-search {
+    margin-bottom: 20px;
+    padding: 16px;
+    border: 1px solid #c5ded2;
+    background: #f6fbf8;
+}
+
+.translation-search h2 {
+    margin: 0 0 12px;
+    color: #367461;
+    font-size: 16px;
+}
+
+#song-search {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #b5d4c6;
+    background: #ffffff;
+    color: #31534c;
+    font: inherit;
+    outline: none;
+}
+
+#song-search:focus {
+    border-color: #5c9b80;
+}
+
+#search-results {
+    display: none;
+    margin-top: 10px;
+    border: 1px solid #d5e7de;
+    background: #ffffff;
+}
+
+#search-results.active {
+    display: block;
+}
+
+.search-result {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #e2eee7;
+    background: #ffffff;
+    color: #31534c;
+    text-align: left;
+    cursor: pointer;
+}
+
+.search-result:last-child {
+    border-bottom: none;
+}
+
+.search-result:hover {
+    background: #edf7f1;
+}
+
+.search-result-title {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.search-result-artist {
+    font-size: 12px;
+    color: #72998a;
+    margin-bottom: 5px;
+}
+
+.search-result-lyrics {
+    font-size: 12px;
+    color: #668276;
+    line-height: 1.5;
+}
+
+.search-empty {
+    padding: 12px;
+    color: #8aa69a;
+    font-size: 13px;
+}

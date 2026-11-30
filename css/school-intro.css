@@ -1,0 +1,141 @@
+
+/* 학교 소개 페이지 */
+.school-intro {
+    padding: 40px;
+    color: #222222;
+}
+
+.intro-description {
+    text-align: center;
+    color: #777777;
+    margin-bottom: 60px;
+}
+
+/* 각 영역 공통 */
+.intro-section {
+    margin-bottom: 65px;
+}
+
+.intro-section h2 {
+    font-size: 22px;
+    color: #222222;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dddddd;
+    margin-bottom: 30px;
+}
+
+/* 교훈 */
+.motto-box {
+    padding: 25px 20px;
+    text-align: center;
+    color: #222222;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+/* 학교 상징 */
+.symbol-container {
+    display: flex;
+    gap: 30px;
+}
+
+.symbol-item {
+    flex: 1;
+    text-align: center;
+}
+
+.symbol-image {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #f5f5f5;
+}
+
+.symbol-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.symbol-item span {
+    display: block;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #777777;
+}
+
+.symbol-item h3 {
+    margin: 7px 0;
+    color: #222222;
+    font-size: 19px;
+}
+
+.symbol-item p {
+    color: #666666;
+    font-size: 14px;
+}
+
+/* 교표 */
+.emblem-section {
+    text-align: center;
+}
+
+.emblem-image {
+    width: 230px;
+    height: 230px;
+    margin: 0 auto;
+}
+
+.emblem-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 인사말 */
+.greeting-box {
+    padding: 25px 20px;
+    line-height: 2;
+    text-align: center;
+}
+
+.greeting-box p {
+    font-size: 15px;
+    font-weight: normal;
+    color: #444444;
+    margin: 0 0 22px;
+}
+
+.greeting-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* 모바일 */
+@media (max-width: 600px) {
+    .school-intro {
+        padding: 25px 18px;
+    }
+
+    .symbol-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .symbol-image {
+        height: 220px;
+    }
+
+    .motto-box {
+        font-size: 17px;
+    }
+
+    .greeting-box {
+        padding: 20px 5px;
+    }
+}
+
+
+

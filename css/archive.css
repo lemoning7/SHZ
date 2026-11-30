@@ -1,0 +1,73 @@
+
+/* 자료실 영역 */
+.archive-section {
+    margin-top: 35px;
+}
+
+.archive-heading {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #8caf9b;
+    font-size: 21px;
+    color: #3f5949;
+}
+
+.archive-description {
+    margin: 12px 0 0;
+    color: #888;
+    font-size: 14px;
+}
+
+/* 자료 목록 */
+.archive-list {
+    margin-top: 15px;
+    border-top: 1px solid #dce5df;
+}
+
+.archive-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 15px;
+    border-bottom: 1px solid #dce5df;
+    color: #444;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.archive-item:hover {
+    background: #f1f8f3;
+    text-decoration: none;
+}
+
+.archive-icon {
+    font-size: 28px;
+}
+
+.archive-title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.archive-title strong {
+    font-size: 16px;
+}
+
+.archive-title small {
+    color: #888;
+    font-size: 13px;
+}
+
+.archive-arrow {
+    margin-left: auto;
+    font-size: 26px;
+    color: #8caf9b;
+}
+
+.subpage-back,
+.subpage-back:hover {
+    text-decoration: none;
+}
+
+

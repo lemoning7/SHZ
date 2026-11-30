@@ -1,0 +1,114 @@
+
+/* 상황극·몸연기 활동 안내 */
+.roleplay-header {
+    margin: 25px 0 20px;
+    padding: 15px 18px;
+    background-color: #F3F5F5;
+    border-radius: 8px;
+    color: #555E61;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 표 영역 */
+.roleplay-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* 활동 목록 표 */
+.roleplay-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* 표 제목 */
+.roleplay-table th {
+    padding: 14px 10px;
+    background-color: #EBEEEE;
+    color: #555E61;
+    font-weight: 600;
+    border-bottom: 1px solid #DEE2E3;
+    white-space: nowrap;
+}
+
+/* 표 내용 */
+.roleplay-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #E6E9E9;
+    color: #555E61;
+}
+
+/* 마지막 줄 아래쪽 선 제거 */
+.roleplay-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 마우스를 올렸을 때 */
+.roleplay-table tbody tr:hover td {
+    background-color: #F7F8F8;
+}
+
+/* 새로운 영상이 시작되는 줄 */
+.roleplay-table tbody tr.new-content td {
+    border-top: 2px solid #C9D0D1;
+}
+
+/* 영상 링크 버튼 */
+.roleplay-table td a {
+    display: inline-block;
+    margin: 2px;
+    padding: 7px 12px;
+    border: 1px solid #C3CBCC;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #626D70;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+/* 마우스를 올렸을 때 */
+.roleplay-table td a:hover {
+    background: #92999C;
+    border-color: #92999C;
+    color: #FFFFFF;
+    text-decoration: none !important;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    .roleplay-table {
+        min-width: 550px;
+    }
+}
+
+.roleplay-table td.roleplay-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #555E61;
+    white-space: nowrap;
+}
+
+.roleplay-table td.roleplay-name {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #555E61;
+    white-space: nowrap;
+}
+
+.content-name-cell,
+.content-name {
+    font-weight: bold;
+}
+
+.video-links {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 8px 12px;
+}

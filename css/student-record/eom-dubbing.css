@@ -1,0 +1,301 @@
+/* 성우·더빙 활동 페이지 */
+
+.dubbing-top {
+    text-align: center;
+    padding: 25px 0 30px;
+    border-bottom: 1px solid #E5DAD1;
+}
+
+.dubbing-label {
+    color: #927B6B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.dubbing-top h1 {
+    margin: 12px 0;
+    color: #4C382E;
+}
+
+.dubbing-top p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.dubbing-section {
+    margin-top: 35px;
+}
+
+.dubbing-section h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #665044;
+    color: #4C382E;
+    font-size: 20px;
+}
+
+.dubbing-description {
+    margin: 12px 0 18px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* 접이식 분야 목록 */
+
+.dubbing-category {
+    margin-bottom: 12px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    background: #F5F0EC;
+    overflow: hidden;
+}
+
+.dubbing-category summary {
+    position: relative;
+    padding: 17px 20px;
+    color: #4C382E;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.dubbing-category summary::-webkit-details-marker {
+    display: none;
+}
+
+.dubbing-category summary::after {
+    content: "+";
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    color: #927B6B;
+}
+
+.dubbing-category[open] summary::after {
+    content: "−";
+}
+
+.dubbing-category[open] summary {
+    border-bottom: 1px solid #E5DAD1;
+}
+
+/* 표 */
+
+.dubbing-table-wrap {
+    padding: 15px;
+    background: #FFFFFF;
+    overflow-x: auto;
+}
+
+.dubbing-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+.dubbing-table th {
+    padding: 13px 10px;
+    background: #F5F0EC;
+    color: #665044;
+    font-weight: bold;
+    border-bottom: 1px solid #E5DAD1;
+}
+
+.dubbing-table td {
+    padding: 13px 10px;
+    color: #555;
+    border-bottom: 1px solid #EEEEEE;
+}
+
+.dubbing-table a {
+    color: #927B6B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dubbing-table td.hover-active {
+    background-color: #F5F0EC;
+}
+
+/* 자료가 없을 때 */
+
+.dubbing-empty {
+    padding: 20px 10px;
+    color: #999;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* 표에 자료를 추가하면 안내 문구 숨기기 */
+
+.dubbing-table-wrap:has(.dubbing-table tbody tr) .dubbing-empty {
+    display: none;
+}
+
+/* 작은 화면 */
+
+@media (max-width: 600px) {
+    .dubbing-table {
+        min-width: 480px;
+    }
+
+    .dubbing-category summary {
+        padding: 15px;
+    }
+}
+
+.dubbing-work-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    margin-bottom: 15px;
+    border: 1px solid #E5DAD1;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.dubbing-work-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #F5F0EC;
+    color: #4C382E;
+    font-weight: bold;
+    text-align: center;
+}
+
+.dubbing-episode-list {
+    padding: 5px 15px;
+    background: #FFFFFF;
+}
+
+.dubbing-episode {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #EEEEEE;
+    font-size: 14px;
+}
+
+.dubbing-episode:last-child {
+    border-bottom: none;
+}
+
+.dubbing-episode a {
+    flex-shrink: 0;
+    color: #927B6B;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dubbing-episode a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .dubbing-work-row {
+        grid-template-columns: 1fr;
+    }
+
+    .dubbing-work-name {
+        justify-content: flex-start;
+        padding: 13px 15px;
+    }
+}
+
+.dubbing-table .new-work td {
+    border-top: 2px solid #D5C7BC;
+}
+
+/* 더빙 활동 검색창 */
+.dubbing-search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 25px;
+}
+
+.dubbing-search input {
+    flex: 1;
+    min-width: 180px;
+    padding: 11px 13px;
+    border: 1px solid #D5C7BC;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.dubbing-search button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #665044;
+    color: white;
+    cursor: pointer;
+}
+
+#dubbingSearchMessage {
+    flex-basis: 100%;
+    margin: 0;
+    color: #927B6B;
+    font-size: 13px;
+}
+
+/* 검색 결과 강조 */
+.dubbing-table tr.search-highlight td,
+.dubbing-table td.work-name-cell:has(+ tr.search-highlight),
+.dubbing-table td.work-name-cell[rowspan] {
+    transition: background-color 0.2s;
+}
+
+.dubbing-table tr.search-highlight td {
+    background-color: #E5DAD1 !important;
+}
+
+/* 영상 보기 링크를 버튼 형태로 변경 */
+.dubbing-table td a {
+    display: inline-block;
+    margin: 2px;
+    padding: 7px 12px;
+    border: 1px solid #D5C7BC;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #927B6B;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none !important;
+    transition: 0.2s;
+}
+
+/* 버튼에 마우스를 올렸을 때 */
+.dubbing-table td a:hover {
+    background: #bb9d88;
+    color: #FFFFFF;
+    text-decoration: none !important;
+}
+
+.dubbing-table td.work-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #51443C;
+    white-space: nowrap;
+}
+
+.dubbing-table td.dubbing-name {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #51443C;
+    white-space: nowrap;
+}
+
+/* 마우스가 올라간 행과 해당 작품명만 배경색 변경 */
+.dubbing-table td.hover-active {
+    background-color: #F5F0EC;
+}
+
+

@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    font-family: "Pretendard", "맑은 고딕", sans-serif;
+}
+
+#background-video{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: -3;
+}
+
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(255,255,255,0.45);
+    backdrop-filter: blur(4px);
+
+    z-index: -2;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    width: 350px;
+    margin-bottom: 50px;
+}
+
+.password-box{
+
+    width: 700px;
+    max-width: 90%;
+
+    height: 80px;
+
+    background: white;
+
+    border: 4px solid #aeb5ea;
+    border-radius: 50px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 25px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.08);
+}
+
+.icon-left{
+    font-size: 28px;
+    margin-right: 15px;
+}
+
+.password-box input{
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 22px;
+}
+
+.password-box input::placeholder{
+    color: #aeb5ea;
+}
+
+#togglePassword{
+
+    border: none;
+    background: none;
+
+    cursor: pointer;
+
+    font-size: 20px;
+}
+
+.enter-button{
+
+    margin-top: 25px;
+
+    width: 220px;
+    height: 55px;
+
+    border: none;
+    border-radius: 40px;
+
+    background: #9fc4ff;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.enter-button:hover{
+    transform: translateY(-3px);
+}
+
+#error-message{
+
+    margin-top: 15px;
+
+    color: red;
+    font-size: 15px;
+}
+
+/* 처음 나타나는 클릭 안내 */
+#click-guide {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+
+    z-index: 10;
+    cursor: pointer;
+}
+
+/* 비밀번호 화면 처음에는 숨기기 */
+.container {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+/* 클릭하면 비밀번호 화면 나타내기 */
+.container.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+.login-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    position: relative;
+    top: 4.5px;
+    left: 0.2px;
+}

@@ -1,0 +1,117 @@
+
+/* 콘텐츠 활동 안내 */
+.contents-header {
+    margin: 25px 0 20px;
+    padding: 15px 18px;
+    background-color: #F1F6F0;
+    border-radius: 8px;
+    color: #405744;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* 표 영역 */
+.contents-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* 콘텐츠 목록 표 */
+.contents-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* 표 제목 */
+.contents-table th {
+    padding: 14px 10px;
+    background-color: #E8F0E6;
+    color: #405744;
+    font-weight: 600;
+    border-bottom: 1px solid #DCE8DA;
+    white-space: nowrap;
+}
+
+/* 표 내용 */
+.contents-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #E6EDE4;
+    color: #405744;
+}
+
+/* 마지막 줄 아래쪽 선 제거 */
+.contents-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* 콘텐츠명 */
+.contents-table td.content-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #405744;
+    white-space: nowrap;
+}
+
+/* 행 전체에 마우스를 올렸을 때 */
+.contents-table tbody tr:hover td {
+    background-color: #F5F8F4;
+}
+
+/* 새로운 콘텐츠가 시작되는 줄 */
+.contents-table tbody tr.new-content td {
+    border-top: 2px solid #C5D8C2;
+}
+
+/* 영상 및 후기 링크 버튼 */
+.contents-table td a {
+    display: inline-block;
+    margin: 2px;
+    padding: 7px 12px;
+    border: 1px solid #B6CBB3;
+    border-radius: 4px;
+    background: #FFFFFF;
+    color: #547957;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none !important;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+/* 마우스를 올렸을 때 */
+.contents-table td a:hover {
+    background: #668B68;
+    border-color: #668B68;
+    color: #FFFFFF;
+    text-decoration: none !important;
+}
+
+/* 비공개 영상 */
+.video-private {
+    color: #8B9B88;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* 모바일 화면 */
+@media (max-width: 600px) {
+    .contents-table {
+        min-width: 450px;
+    }
+}
+
+.contents-table td.content-name-cell {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #405744;
+    white-space: nowrap;
+}
+
+.contents-table td.content-name {
+    background-color: #FFFFFF;
+    font-weight: 600;
+    color: #405744;
+    white-space: nowrap;
+}
