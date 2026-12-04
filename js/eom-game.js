@@ -146,6 +146,8 @@ document.addEventListener("click", function (event) {
         "파피 플레이타임5 (Poppy Playtime5)": ["뽀삐", "빠삐"],
         "펍지: 배틀그라운드 (PUBG: BATTLEGROUNDS)": ["배그"],
         "호그와트 레거시 (Hogwarts Legacy)": ["해리포터"],
+        "포테이토 플리즈 (POTATO PLEASE)": ["감자"],
+        "피크 (PEAK)": ["등산"],
     };
 
 // 게임 검색
