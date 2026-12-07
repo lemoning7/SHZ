@@ -148,6 +148,7 @@ document.addEventListener("click", function (event) {
         "호그와트 레거시 (Hogwarts Legacy)": ["해리포터"],
         "포테이토 플리즈 (POTATO PLEASE)": ["감자"],
         "피크 (PEAK)": ["등산"],
+        "더브 나이트 라이브 (Dub Night Live)": ["더빙", "더빙게임"]
     };
 
 // 게임 검색
